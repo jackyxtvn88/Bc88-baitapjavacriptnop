@@ -57,4 +57,11 @@ document.getElementById("button-hinhChuNhat").onclick = function () {
     let resultHinhChuNhatDiv = document.getElementById("result-hinhChuNhat");
     resultHinhChuNhatDiv.innerHTML = `Diện tích: ${dienTich} - Chu vi: ${chuVi}`;
 }
-  
+  // bài 5: Tính tổng 2 ký số
+document.getElementById("button-tongHaiSo").onclick = function() {
+    var e = document.getElementById("twoDigitNumber").value
+      , t = Math.floor(e / 10)
+      , n = e % 10;
+    document.getElementById("result-tongHaiSo").innerHTML = t + n
+}
+;
